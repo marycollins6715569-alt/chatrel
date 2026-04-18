@@ -1,0 +1,70 @@
+# ---- NEVER COMMIT CHAT DATA ----
+# Your own chat exports — keep these out of the repo at all costs.
+chat_*.json
+chats/
+*.msg.json
+*_chat.json
+my_chat.json
+private_chat.json
+
+# Decrypted WeChat databases (if you use the wechat adapter)
+decrypted/
+xwechat_files/
+all_keys.json
+*.db
+*.db-shm
+*.db-wal
+*.kvdb*
+
+# Generated per-couple outputs
+output/
+reports/
+metrics_*.json
+depth_metrics.json
+attachment_forecast.json
+conflict_events.json
+resilience_metrics.json
+memory_book_data.json
+bot_data.json
+*.html
+!docs/screenshots/*.html   # synthetic-data demo pages are OK
+
+# ---- Standard Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.pytest_cache/
+.coverage
+.coverage.*
+.tox/
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+
+# Environments
+.env
+.venv
+venv/
+env/
+ENV/
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Plotly artifacts
+plotly_chrome/

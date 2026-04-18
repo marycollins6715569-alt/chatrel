@@ -1,0 +1,76 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chatrel"
+version = "0.1.0"
+description = "Apply 7 psychology frameworks (Sternberg, Knapp, Attachment, Gottman, Social Penetration, Critical Slowing, LIWC) to your chat history with a partner. Local, privacy-preserving, Chinese + English."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "ChatRel contributors" },
+]
+keywords = [
+    "nlp",
+    "chinese-nlp",
+    "relationship-analysis",
+    "attachment-theory",
+    "sternberg",
+    "gottman",
+    "couples",
+    "wechat",
+    "psychology",
+    "liwc",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: End Users/Desktop",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Natural Language :: Chinese (Simplified)",
+    "Natural Language :: English",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+    "Topic :: Sociology",
+]
+dependencies = [
+    "jieba>=0.42",
+    "snownlp>=0.12",
+    "pandas>=2.0",
+    "numpy>=1.24",
+    "plotly>=5.18",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7",
+    "ruff>=0.1",
+    "black>=24.0",
+]
+
+[project.scripts]
+chatrel = "chatrel.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/marycollins6715569-alt/chatrel"
+Issues = "https://github.com/marycollins6715569-alt/chatrel/issues"
+Documentation = "https://github.com/marycollins6715569-alt/chatrel/tree/main/docs"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+chatrel = ["bot/static/*.html", "bot/static/*.js", "bot/static/*.css"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.black]
+line-length = 100
+target-version = ["py310"]
