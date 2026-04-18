@@ -1,12 +1,24 @@
+<div align="center">
+
 # ChatRel
 
-**Apply 7 empirically-grounded psychology frameworks to your chat history with a partner. 100% local, privacy-preserving. Chinese + English.**
+**Apply 7 empirically-grounded psychology frameworks to your chat history with a partner.**
+**100% local · privacy-preserving · Chinese + English.**
 
-[中文 README](README.zh.md) · [Methodology](docs/methodology.md) · [Limitations](docs/limitations.md) · [Schema](docs/schema.md)
+[![Tests](https://github.com/marycollins6715569-alt/chatrel/actions/workflows/test.yml/badge.svg)](https://github.com/marycollins6715569-alt/chatrel/actions/workflows/test.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
+[![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)
+
+[中文 README](README.zh.md) · [Methodology](docs/methodology.md) · [Limitations](docs/limitations.md) · [Schema](docs/schema.md) · [Changelog](CHANGELOG.md)
+
+<img src="docs/screenshots/portal.png" alt="ChatRel portal" width="720">
+
+</div>
 
 ---
 
-Most chat analyzers give you a word cloud, a sentiment line, and a heatmap. ChatRel does the opposite: it takes the dyadic interaction signals you already generated — in seven months of messaging your partner — and maps them onto the frameworks relationship scientists have actually studied for 40+ years:
+Most chat analyzers give you a word cloud, a sentiment line, and a heatmap. ChatRel does the opposite: it takes the dyadic interaction signals you already generated — seven months of messages with your partner — and maps them onto the frameworks relationship scientists have actually studied for 40+ years:
 
 | Framework | What it measures | Anchor citation |
 |---|---|---|
@@ -22,9 +34,19 @@ Most chat analyzers give you a word cloud, a sentiment line, and a heatmap. Chat
 
 ## Screenshots
 
-<!-- screenshots go in docs/screenshots/; commit ones generated from synthetic data only -->
+All images below are generated from the **synthetic demo dataset** (`sample_data/synthetic_couple.json`) that ships with the repo — no real chat data.
 
-`docs/screenshots/` contains demo images generated from the synthetic dataset shipped in `sample_data/`.
+<div align="center">
+
+| Depth / Sternberg / Knapp | Attachment & 12-week forecast |
+|:---:|:---:|
+| <img src="docs/screenshots/depth.png" width="420"> | <img src="docs/screenshots/attachment.png" width="420"> |
+| **Conflict-repair events** | **External-threat resilience** |
+| <img src="docs/screenshots/conflict.png" width="420"> | <img src="docs/screenshots/resilience.png" width="420"> |
+| **Auto-curated memory book** | **Portal** |
+| <img src="docs/screenshots/memory.png" width="420"> | <img src="docs/screenshots/portal.png" width="420"> |
+
+</div>
 
 ## Install
 
