@@ -27,7 +27,7 @@
 ## 安装
 
 ```bash
-git clone https://github.com/RUANGUANYUAN11111/chatrel.git
+git clone https://github.com/ruanflux/chatrel.git
 cd chatrel
 pip install -e .
 ```

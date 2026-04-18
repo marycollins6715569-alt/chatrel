@@ -31,7 +31,7 @@ Thanks for wanting to help make this better. A few notes to save us both time.
 ## Dev setup
 
 ```bash
-git clone https://github.com/RUANGUANYUAN11111/chatrel.git
+git clone https://github.com/ruanflux/chatrel.git
 cd chatrel
 python -m venv .venv && source .venv/bin/activate  # or Scripts\activate on Windows
 pip install -e ".[dev]"

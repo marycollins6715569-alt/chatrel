@@ -57,9 +57,9 @@ dev = [
 chatrel = "chatrel.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/RUANGUANYUAN11111/chatrel"
-Issues = "https://github.com/RUANGUANYUAN11111/chatrel/issues"
-Documentation = "https://github.com/RUANGUANYUAN11111/chatrel/tree/main/docs"
+Homepage = "https://github.com/ruanflux/chatrel"
+Issues = "https://github.com/ruanflux/chatrel/issues"
+Documentation = "https://github.com/ruanflux/chatrel/tree/main/docs"
 
 [tool.setuptools.packages.find]
 where = ["src"]
