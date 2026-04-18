@@ -46,6 +46,6 @@ header.top{{background:{header_bg}}}
 <div class="wrap">
 {body}
 </div>
-<footer>Generated locally by <a href="https://github.com/marycollins6715569-alt/chatrel" style="color:#888">ChatRel</a></footer>
+<footer>Generated locally by <a href="https://github.com/RUANGUANYUAN11111/chatrel" style="color:#888">ChatRel</a></footer>
 </body></html>
 """

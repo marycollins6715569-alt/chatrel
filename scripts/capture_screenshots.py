@@ -54,10 +54,13 @@ def main() -> None:
                 print(f"skip (not found): {html_name}")
                 continue
             page = context.new_page()
-            page.goto(html_path.as_uri())
-            page.wait_for_load_state("networkidle", timeout=10_000)
-            # Give Plotly charts a sec to render
-            page.wait_for_timeout(1500)
+            page.goto(html_path.as_uri(), wait_until="domcontentloaded", timeout=60_000)
+            try:
+                page.wait_for_load_state("networkidle", timeout=15_000)
+            except Exception:
+                pass  # plotly CDN is slow / offline — proceed anyway
+            # Give Plotly charts time to render
+            page.wait_for_timeout(2500)
             target = SCREENSHOTS / png_name
             page.screenshot(
                 path=str(target),

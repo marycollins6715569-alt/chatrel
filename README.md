@@ -5,7 +5,7 @@
 **Apply 7 empirically-grounded psychology frameworks to your chat history with a partner.**
 **100% local · privacy-preserving · Chinese + English.**
 
-[![Tests](https://github.com/marycollins6715569-alt/chatrel/actions/workflows/test.yml/badge.svg)](https://github.com/marycollins6715569-alt/chatrel/actions/workflows/test.yml)
+[![Tests](https://github.com/RUANGUANYUAN11111/chatrel/actions/workflows/test.yml/badge.svg)](https://github.com/RUANGUANYUAN11111/chatrel/actions/workflows/test.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)
@@ -51,7 +51,7 @@ All images below are generated from the **synthetic demo dataset** (`sample_data
 ## Install
 
 ```bash
-git clone https://github.com/marycollins6715569-alt/chatrel.git
+git clone https://github.com/RUANGUANYUAN11111/chatrel.git
 cd chatrel
 pip install -e .
 ```
