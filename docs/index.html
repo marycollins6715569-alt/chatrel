@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ChatRel — Psychology-Grounded Chat Analytics</title>
+<meta name="description" content="Apply 7 psychology frameworks (Sternberg, Knapp, ECR-R attachment, Gottman, Social Penetration, Critical Slowing, LIWC) to your chat history. Local, privacy-preserving, open source.">
+<meta property="og:title" content="ChatRel — Psychology-Grounded Chat Analytics">
+<meta property="og:description" content="Apply 7 psychology frameworks to your chat history. Local, private, open source.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",Segoe UI,Roboto,Arial,sans-serif;
+     line-height:1.65;color:#1a1a1a;background:#faf7ff}
+.hero{background:linear-gradient(135deg,#4f8cff 0%,#7d5fff 50%,#ff5a7e 100%);
+       color:#fff;padding:90px 20px 100px;text-align:center;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at top, rgba(255,255,255,.15), transparent 60%);pointer-events:none}
+.hero h1{font-size:56px;font-weight:800;letter-spacing:-1px;margin-bottom:14px;position:relative}
+.hero .tag{font-size:20px;opacity:.95;max-width:680px;margin:0 auto 36px;position:relative;line-height:1.5}
+.cta-row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;position:relative}
+.btn{display:inline-block;padding:14px 28px;border-radius:10px;font-weight:600;font-size:16px;
+      text-decoration:none;transition:transform .1s,box-shadow .1s;cursor:pointer}
+.btn-primary{background:#fff;color:#4f2a9e}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.18)}
+.btn-secondary{background:rgba(255,255,255,.18);color:#fff;border:1.5px solid rgba(255,255,255,.4);backdrop-filter:blur(6px)}
+.btn-secondary:hover{background:rgba(255,255,255,.28)}
+.wrap{max-width:1100px;margin:0 auto;padding:50px 20px 80px}
+h2{font-size:28px;margin:48px 0 16px;color:#2a3042}
+.frameworks{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:20px}
+.fw{background:#fff;border-radius:12px;padding:18px 22px;box-shadow:0 1px 4px rgba(0,0,0,.05);border-top:3px solid}
+.fw:nth-child(1){border-color:#4f8cff}.fw:nth-child(2){border-color:#7d5fff}.fw:nth-child(3){border-color:#ff5a7e}
+.fw:nth-child(4){border-color:#d9534f}.fw:nth-child(5){border-color:#f0ad4e}.fw:nth-child(6){border-color:#5cb85c}
+.fw:nth-child(7){border-color:#333}
+.fw h3{font-size:16px;margin-bottom:6px;color:#2a3042}
+.fw p{font-size:13px;color:#666}
+.fw .cite{font-size:11px;color:#999;margin-top:8px;font-family:Menlo,Consolas,monospace}
+.demo-section{background:#fff;border-radius:16px;padding:32px;margin-top:40px;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+.demo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:20px}
+.demo-card{display:block;padding:16px 20px;background:#f7f5ff;border-radius:10px;text-decoration:none;color:inherit;
+            transition:background .1s,transform .1s;border-left:3px solid #7d5fff}
+.demo-card:hover{background:#ece5ff;transform:translateX(3px)}
+.demo-card .icon{font-size:24px;margin-bottom:6px;display:block}
+.demo-card h4{font-size:15px;color:#2a3042;margin-bottom:4px}
+.demo-card p{font-size:12px;color:#666}
+.privacy-box{background:#f0f9f4;border-left:4px solid #5cb85c;padding:18px 22px;border-radius:8px;margin-top:32px}
+.privacy-box strong{color:#2a7a2a}
+footer{background:#2a2a3a;color:#ccc;padding:40px 20px;text-align:center;margin-top:60px}
+footer a{color:#a4c8ff}
+.install{background:#1e1e2e;color:#dcdcdc;padding:16px 20px;border-radius:8px;font-family:Menlo,Consolas,monospace;font-size:14px;margin:20px 0;overflow-x:auto}
+.install .c{color:#89ddff}
+.install .s{color:#c3e88d}
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <h1>ChatRel</h1>
+  <p class="tag">Apply <b>7 psychology frameworks</b> to your chat history with a partner.<br>
+     Local. Privacy-preserving. Open source. Chinese + English.</p>
+  <div class="cta-row">
+    <a class="btn btn-primary" href="demo/">🚀 See the Live Demo</a>
+    <a class="btn btn-secondary" href="https://github.com/ruanflux/chatrel">⭐ GitHub</a>
+  </div>
+</section>
+
+<div class="wrap">
+
+<h2>Not another sentiment curve.</h2>
+<p style="font-size:17px;color:#555;max-width:760px">
+Most chat analyzers give you a word cloud, a sentiment line, and a heatmap. ChatRel does the
+opposite: it takes the signals you already generated — in months of texting your partner — and
+maps them onto frameworks that relationship scientists have actually studied for 40+ years.
+</p>
+
+<h2>The 7 frameworks</h2>
+<div class="frameworks">
+  <div class="fw"><h3>Sternberg Triangular</h3>
+    <p>Intimacy × Passion × Commitment as three separable axes, each tracked weekly.</p>
+    <div class="cite">Sternberg (1986)</div></div>
+  <div class="fw"><h3>Knapp Relational Stages</h3>
+    <p>10-stage model of relationship development, anchored by language milestones.</p>
+    <div class="cite">Knapp (1978)</div></div>
+  <div class="fw"><h3>ECR-R Attachment</h3>
+    <p>Anxiety × Avoidance dimensions mapped to Bartholomew 4-category types.</p>
+    <div class="cite">Fraley et al. (2000); Bartholomew &amp; Horowitz (1991)</div></div>
+  <div class="fw"><h3>Gottman 5:1 + Four Horsemen</h3>
+    <p>Positive-to-negative interaction ratio; criticism / contempt / defensiveness / stonewalling.</p>
+    <div class="cite">Gottman (1994)</div></div>
+  <div class="fw"><h3>Social Penetration</h3>
+    <p>Self-disclosure layered shallow → core across time.</p>
+    <div class="cite">Altman &amp; Taylor (1973)</div></div>
+  <div class="fw"><h3>Critical Slowing (EWS)</h3>
+    <p>Rising variance + AR(1) as early-warning signals for regime shifts.</p>
+    <div class="cite">Scheffer et al. (2009)</div></div>
+  <div class="fw"><h3>LIWC (Chinese proxy)</h3>
+    <p>Function-word / cognitive / affective markers linked to relationship satisfaction.</p>
+    <div class="cite">Pennebaker et al.</div></div>
+</div>
+
+<div class="demo-section">
+  <h2 style="margin-top:0">🚀 Live demo — try these reports now</h2>
+  <p style="color:#666;font-size:14px">All demo reports below are generated from a <b>fully synthetic</b> 90-day couple chat (<code>sample_data/synthetic_couple.json</code>). No real chat data.</p>
+  <div class="demo-grid">
+    <a class="demo-card" href="demo/"><span class="icon">🏠</span>
+      <h4>Portal</h4><p>Index of all analyses with key metrics at a glance.</p></a>
+    <a class="demo-card" href="demo/depth_report.html"><span class="icon">❤️</span>
+      <h4>Depth / Sternberg / Knapp</h4><p>Weekly IDS, triad scores, phase timeline.</p></a>
+    <a class="demo-card" href="demo/attachment_forecast_report.html"><span class="icon">🧬</span>
+      <h4>Attachment + Forecast</h4><p>ECR-R dimensions, 12-week trajectory, Gottman 5:1, EWS.</p></a>
+    <a class="demo-card" href="demo/conflict_report.html"><span class="icon">🔥</span>
+      <h4>Conflict-Repair</h4><p>Event detection, who initiates, repair lag, monthly trend.</p></a>
+    <a class="demo-card" href="demo/resilience_report.html"><span class="icon">🛡️</span>
+      <h4>External Resilience</h4><p>Threat exposure, trust density, composite RCI.</p></a>
+    <a class="demo-card" href="demo/memory_book.html"><span class="icon">📖</span>
+      <h4>Memory Book</h4><p>Auto-curated highlights — firsts, sweetest, deepest moments.</p></a>
+  </div>
+</div>
+
+<h2>Install on your own data</h2>
+<div class="install">
+<span class="c">git</span> clone https://github.com/ruanflux/chatrel.git<br>
+<span class="c">cd</span> chatrel<br>
+<span class="c">pip</span> install -e .<br>
+<br>
+<span style="color:#aaa"># Try it on synthetic demo data first:</span><br>
+chatrel sample --out <span class="s">sample_data/synthetic_couple.json</span><br>
+chatrel analyze <span class="s">sample_data/synthetic_couple.json</span> --out ./output<br>
+<span class="c">start</span> ./output/index.html
+</div>
+
+<p style="color:#666;font-size:14px">Supports Telegram JSON exports, generic CSV, and (via external decryption tools) WeChat.
+See <a href="https://github.com/ruanflux/chatrel/blob/main/docs/schema.md">schema docs</a> for the canonical input format — any platform can be adapted.</p>
+
+<div class="privacy-box">
+  <p><strong>🔒 Privacy is not a feature. It's the entire architecture.</strong></p>
+  <p style="font-size:14px;color:#555;margin-top:8px">Your chat never leaves your machine. No API calls, no telemetry, no account, no cloud. Plotly loads from a CDN at view time but reads zero data. <code>.gitignore</code> blocks every pattern that would leak chat content. Every signal, every score, every insight is computed and rendered locally.</p>
+</div>
+
+<h2>Methodology &amp; limits</h2>
+<p style="font-size:14px;color:#666;max-width:760px">
+ChatRel produces <b>proxy signals</b>, not diagnoses. Thresholds are heuristic. Forecasts are damped linear extrapolation with mean reversion — not probabilistic predictions. Never label a real person "anxious-preoccupied" based on one 2D scatter plot. Read the <a href="https://github.com/ruanflux/chatrel/blob/main/docs/limitations.md">limitations doc</a> before making strong claims.
+</p>
+
+</div>
+
+<footer>
+  <p>MIT License · Built with Python + jieba + SnowNLP + Plotly</p>
+  <p style="margin-top:10px">
+    <a href="https://github.com/ruanflux/chatrel">GitHub</a> ·
+    <a href="https://github.com/ruanflux/chatrel/blob/main/docs/methodology.md">Methodology</a> ·
+    <a href="https://github.com/ruanflux/chatrel/blob/main/docs/limitations.md">Limitations</a> ·
+    <a href="https://github.com/ruanflux/chatrel/blob/main/README.zh.md">中文 README</a>
+  </p>
+</footer>
+
+</body>
+</html>

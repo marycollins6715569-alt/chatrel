@@ -1,5 +1,8 @@
 # ChatRel · 关系对话心理学分析工具
 
+### **[🚀 在线 Demo（不需要安装直接看）→](https://ruanflux.github.io/chatrel/)**
+
+
 **把 7 个经过实证研究的心理学框架应用到你和伴侣的聊天记录上。全本地、不联网。支持中英文。**
 
 [English README](README.md) · [方法论](docs/methodology.md) · [局限](docs/limitations.md) · [数据格式](docs/schema.md)

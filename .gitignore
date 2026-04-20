@@ -27,7 +27,10 @@ resilience_metrics.json
 memory_book_data.json
 bot_data.json
 *.html
-!docs/screenshots/*.html   # synthetic-data demo pages are OK
+# but DO include the published GitHub Pages site (synthetic demo only)
+!docs/index.html
+!docs/screenshots/*.html
+!docs/demo/*.html
 
 # ---- Standard Python ----
 __pycache__/

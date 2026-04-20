@@ -8,11 +8,13 @@
 [![Tests](https://github.com/ruanflux/chatrel/actions/workflows/test.yml/badge.svg)](https://github.com/ruanflux/chatrel/actions/workflows/test.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
-[![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)
+[![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-ruanflux.github.io%2Fchatrel-7d5fff)](https://ruanflux.github.io/chatrel/)
+
+### **[🚀 Try the live demo →](https://ruanflux.github.io/chatrel/)**
 
 [中文 README](README.zh.md) · [Methodology](docs/methodology.md) · [Limitations](docs/limitations.md) · [Schema](docs/schema.md) · [Changelog](CHANGELOG.md)
 
-<img src="docs/screenshots/portal.png" alt="ChatRel portal" width="720">
+<a href="https://ruanflux.github.io/chatrel/"><img src="docs/screenshots/portal.png" alt="ChatRel portal" width="720"></a>
 
 </div>
 
